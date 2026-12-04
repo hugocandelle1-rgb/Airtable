@@ -10,7 +10,7 @@ Un « bouton à idées » autonome dans la voiture, sans téléphone ni Android 
 
 ## Points faibles
 - **Le problème du porteur se règle peut-être pour moins de 70 €.** Google attribue souvent les déconnexions filaires au câble ([support Google](https://support.google.com/androidauto/answer/6348190)), et un adaptateur sans fil coûte de 55 à 65 € ([Le Café du Geek](https://lecafedugeek.fr/test-aawireless-two-ladaptateur-android-auto-sans-fil-qui-libere-vos-trajets/)). L'objet doit aussi se justifier par la vie privée.
-- **Le problème du porteur n'est pas celui de la cible**, qui n'a pas Android Auto (annexe D).
+- **La cible n'a pas Android Auto** : elle n'a donc pas le problème du porteur (annexe D).
 - **Sans échéance, un ingénieur risque de peaufiner le matériel avant de vérifier l'usage**, alors que la valeur se joue dans le récapitulatif du soir.
 
 ## Risques majeurs
@@ -67,15 +67,15 @@ Sans délai imposé, on avance par versions, chacune validée par l'usage.
 **Le prototype remplit sa mission si, après 4 à 6 semaines d'usage** (seuils estimés, à figer avant de commencer) :
 1. aucune idée n'a été perdue à cause de l'objet ;
 2. au moins 9 déclenchements sur 10 se sont faits sans regarder, et jamais avec le téléphone en main ;
-3. il y a eu au moins 3 captures par semaine, et ce rythme tient encore en semaines 4 à 6 ;
+3. au moins 3 captures par semaine, encore en semaines 4 à 6 ;
 4. au moins 80 % des fiches se lisent sans réécouter l'audio ;
 5. au moins 50 % des idées rouvertes sous 7 jours, et une idée par mois avancée grâce à une relance ;
 6. test de privation : sur une semaine sans l'objet, le porteur constate qu'il perd des idées.
 
 ## Annexe D : la cible commerciale (second plan)
 - **Persona (hypothèse) :** Léa, 26 ans, aide-soignante à domicile, Clio de 2010 à autoradio d'origine, Android sur support à ventouse ; elle refuse que ses notes entraînent une IA. Profil plausible : âge moyen des voitures en France, 11,8 ans au 1er janvier 2026 ([SDES](https://www.statistiques.developpement-durable.gouv.fr/40-millions-de-voitures-en-circulation-en-france-au-1er-janvier-2026)).
-- **Le problème est-il partagé ?** L'instabilité d'Android Auto, non. L'interdiction du téléphone tenu en main, oui : 135 € d'amende et 3 points ([L'argus](https://www.largus.fr/actualite-automobile/utiliser-son-telephone-dans-une-voiture-a-l-arret-est-ce-autorise-30000069.html), article R412-6-1 du Code de la route). Mais la cible a un contournement gratuit : « Ok Google » avec le téléphone dans un support (opinion, non testé). C'est lui qu'il faut battre, sur la fiabilité dans le bruit et sur la vie privée.
-- **Ce que la cible change :** prix bas, pose sans outil, ni compte ni abonnement obligatoire, traitement possible sur un téléphone d'entrée de gamme (à confirmer par l'architecte). La vie privée comme argument reste à prouver : 51 % des Français la placent parmi leurs trois premiers critères, derrière le prix (57 %) et la qualité (61 %) ([CNIL](https://cnil.fr/fr/les-francais-sont-ils-prets-payer-pour-des-services-en-ligne-sans-publicite-ciblee) , étude Harris ; extrait de recherche, page non ouverte).
+- **Le problème est-il partagé ?** L'instabilité d'Android Auto, non. L'interdiction du téléphone tenu en main, oui : 135 € d'amende et 3 points ([L'argus](https://www.largus.fr/actualite-automobile/utiliser-son-telephone-dans-une-voiture-a-l-arret-est-ce-autorise-30000069.html), article R412-6-1 du Code de la route). Contournement gratuit à battre (opinion) : « Ok Google » avec le téléphone sur support, à dépasser en fiabilité dans le bruit et en vie privée.
+- **Ce que la cible change :** prix bas, pose sans outil, ni compte ni abonnement obligatoire, traitement possible sur un téléphone d'entrée de gamme (à confirmer par l'architecte). La vie privée comme argument reste à prouver : 51 % des Français la placent parmi leurs trois premiers critères, derrière le prix (57 %) et la qualité (61 %) ([CNIL](https://cnil.fr/fr/les-francais-sont-ils-prets-payer-pour-des-services-en-ligne-sans-publicite-ciblee), étude Harris ; extrait de recherche, page non ouverte).
 - **Tests auprès de 5 à 10 personnes :**
   1. entretien sur « le dernier trajet où une idée vous est venue » et photos de l'habitacle ;
   2. maquette imprimée en 3D posée une semaine : la personne note à l'arrêt chaque usage qu'elle en aurait fait ;
