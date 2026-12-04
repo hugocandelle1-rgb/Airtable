@@ -20,7 +20,7 @@
   Ce marché paie mieux, mais il exige une conformité de niveau entreprise dès le premier client. **Avis d'un avocat en droit du travail nécessaire.**
 - **Claude Haiku et les autres LLM américains** (business model, architecte technique) : il y a le transfert hors UE, qui repose sur le cadre DPF, contesté devant la CJUE (C-703/25 P), et l'exposition au droit américain. Il faut prévoir une rétention nulle contractuelle, vérifier les conditions commerciales (conservation, entraînement) et garder un fournisseur européen (Mistral, cité par le business model) en alternative tenue à jour, pas seulement théorique.
 - **Airtable comme coffre central** : si le porteur héberge une base pour tous ses utilisateurs, il devient responsable de traitement, ses données sont chez un sous-traitant américain, et il centralise les jetons d'accès, ce qui en fait une cible. En revanche, une connexion de l'utilisateur à **son propre** compte Airtable est acceptable.
-- **Hors de mon domaine, signalés** : vérifier la disponibilité du nom (marque INPI/EUIPO) avant toute communication, et vérifier les brevets si l'objet revient un jour (HP a racheté ceux de Humane).
+- **Hors de mon domaine** : vérifier que le nom est disponible comme marque (INPI/EUIPO).
 
 ## Mon verdict révisé
 **Orange, inchangé, mais pour une raison différente.** La voie « application d'abord » fait passer le risque réglementaire de fort à moyen. Elle augmente en revanche le risque d'un produit indifférencié, et ramène le téléphone au volant. Le feu passe au vert si un critère d'arrêt est fixé avant le pilote, si le pilote est conforme au RGPD et si l'usage en voiture passe par les commandes du véhicule. Il passe au rouge si l'on vise le B2B sans avis en droit du travail.
