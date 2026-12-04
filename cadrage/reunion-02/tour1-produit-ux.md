@@ -20,15 +20,14 @@ Un « bouton à idées » autonome dans la voiture, sans téléphone ni Android 
 | Une idée est perdue (batterie vide, transfert raté) | Moyenne | Fort | Ne rien effacer avant l'accusé de réception ; alerte de batterie au démarrage |
 | Le coffre devient un « cimetière » d'idées jamais relues | Forte | Moyen | Récapitulatif court, statuts, test de privation |
 | Le matériel est longtemps peaufiné sans retour d'usage | Forte | Moyen | Version 0 avec un dictaphone du commerce |
-| Les passagers sont enregistrés à leur insu | Moyenne | Moyen | Voyant rouge et bip à chaque enregistrement |
 
 ## Hypothèses à valider
 - **Un bouton, trouvé sans regarder, suffit, et la transcription tient dans le bruit (H5 de la réunion n°1).** Version 0 : un dictaphone du commerce à un bouton (30 à 60 €, estimation) fixé à l'emplacement prévu ; le soir, transfert par câble et script de transcription et de résumé. Une à deux semaines, rien à souder.
 - **Le récapitulatif fait agir** (annexe C) et **la cible partage le problème** (annexe D).
 
 ## Questions au porteur de projet
-1. Ta voiture a-t-elle une boîte manuelle ou automatique ? Quelle place libre sur la console, et quelle prise (USB, allume-cigare) ?
-2. As-tu écarté un autre câble, un adaptateur sans fil, ou « Ok Google » avec le téléphone dans un support ? Pour quelle raison : fiabilité ou vie privée ?
+1. Ta voiture : boîte manuelle ou automatique, place libre sur la console, prise USB ou allume-cigare ?
+2. Pourquoi écarter un autre câble, un adaptateur sans fil ou « Ok Google » sur support : fiabilité ou vie privée ?
 3. Combien d'idées perds-tu par semaine, et sur quels trajets ?
 4. Où veux-tu relire tes idées le soir (Obsidian ou dossier Markdown, Airtable, Notion) ?
 5. Acceptes-tu de commencer par la version 0 avec un dictaphone ?
@@ -47,13 +46,12 @@ Un « bouton à idées » autonome dans la voiture, sans téléphone ni Android 
 6. **Arrivée.** Rien à faire : transfert dès que l'objet capte le Wi-Fi du domicile ou le téléphone (choix de l'architecte), effacement après accusé de réception. Voyant orange lent : idées en attente ; éclair vert : tout est transféré.
 7. **Rangement dans le coffre.** Une fiche Markdown par idée, rangée par date : titre de 5 à 8 mots, résumé de 2 ou 3 phrases, transcription, audio (gardé 7 jours ou jusqu'à validation, comme en réunion n°1), statut (nouvelle, à creuser, en cours, classée), étiquettes. Pas de géolocalisation.
 8. **Récapitulatif.** Une note par soir à heure fixe (vers 20 h 30), seulement s'il y a eu des idées, jamais en conduite. Un écran : l'idée la plus prometteuse d'abord, puis une ligne par idée avec lien vers sa fiche, « à réécouter » si la transcription est douteuse.
-9. **Relances du LLM.** Deux ou trois questions écrites au plus par idée, concrètes (« quel premier pas ? », « pour qui ? »). Un seul rappel à 7 jours pour une idée prometteuse restée sans réponse. Le dimanche, « 3 idées qui méritent une suite ». Rien sur une idée classée.
-10. **Le soir.** Le porteur répond dans la fiche et change le statut.
+9. **Relances du LLM.** Deux ou trois questions écrites au plus par idée (« quel premier pas ? », « pour qui ? ») ; un seul rappel à 7 jours pour une idée prometteuse sans réponse ; le dimanche, « 3 idées qui méritent une suite ». Le porteur répond dans la fiche et change le statut.
 
 ## Annexe B : forme physique
 - **Un galet de 4 à 5 cm** (estimation : tient dans la paume et dans une poche), sur une base aimantée qui l'oriente toujours de la même façon. On le retire pour le recharger ou s'en servir à pied.
-- **Un seul gros bouton concave, avec un picot central**, pour le trouver au toucher. Trois gestes seulement : appui court, appui long, mot « suite ». Un second bouton ajouterait des risques d'erreur au volant.
-- **Pas d'écran** : il attirerait le regard. Le conducteur est guidé par des sons, les passagers sont prévenus par un voyant.
+- **Un seul gros bouton concave à picot central**, trouvé au toucher. Trois gestes : appui court, appui long, mot « suite ». Un second bouton ajouterait des erreurs au volant.
+- **Pas d'écran**, qui attirerait le regard : des sons pour le conducteur, un voyant pour les passagers.
 
 ## Annexe C : périmètre et critères de réussite
 L'absence de délai permet d'avancer par versions, chacune validée par l'usage avant la suivante.
@@ -75,9 +73,9 @@ L'absence de délai permet d'avancer par versions, chacune validée par l'usage 
 6. test de privation : sur une semaine sans l'objet, le porteur constate qu'il perd des idées.
 
 ## Annexe D : la cible commerciale (second plan)
-- **Persona (hypothèse) :** Léa, 26 ans, aide-soignante à domicile. Elle a une Clio de 2010 avec l'autoradio d'origine et un Android de milieu de gamme sur un support à ventouse. Elle refuse que ses notes entraînent une IA. Ce profil est plausible : en France, les voitures ont 11,8 ans en moyenne au 1er janvier 2026 ([SDES](https://www.statistiques.developpement-durable.gouv.fr/40-millions-de-voitures-en-circulation-en-france-au-1er-janvier-2026)).
+- **Persona (hypothèse) :** Léa, 26 ans, aide-soignante à domicile, Clio de 2010 à autoradio d'origine, Android sur support à ventouse ; elle refuse que ses notes entraînent une IA. Profil plausible : âge moyen des voitures en France, 11,8 ans au 1er janvier 2026 ([SDES](https://www.statistiques.developpement-durable.gouv.fr/40-millions-de-voitures-en-circulation-en-france-au-1er-janvier-2026)).
 - **Le problème est-il partagé ?** L'instabilité d'Android Auto, non. L'interdiction du téléphone tenu en main, oui : 135 € d'amende et 3 points ([L'argus](https://www.largus.fr/actualite-automobile/utiliser-son-telephone-dans-une-voiture-a-l-arret-est-ce-autorise-30000069.html), article R412-6-1 du Code de la route). Mais la cible a un contournement gratuit : « Ok Google » avec le téléphone dans un support (opinion, non testé). C'est lui qu'il faut battre, sur la fiabilité dans le bruit et sur la vie privée.
-- **Ce que la cible change au produit :** prix bas, installation sans outil, pas de compte ni d'abonnement obligatoire, traitement possible sur un téléphone d'entrée de gamme (à confirmer par l'architecte). L'argument de la vie privée reste à prouver. Selon une étude Harris pour la CNIL, 51 % des Français placent la protection des données parmi leurs trois premiers critères, derrière le prix (57 %) et la qualité (61 %) ([CNIL](https://cnil.fr/fr/les-francais-sont-ils-prets-payer-pour-des-services-en-ligne-sans-publicite-ciblee) ; chiffres tirés d'un extrait de recherche, la page n'a pas pu être ouverte).
+- **Ce que la cible change :** prix bas, pose sans outil, ni compte ni abonnement obligatoire, traitement possible sur un téléphone d'entrée de gamme (à confirmer par l'architecte). La vie privée comme argument reste à prouver : 51 % des Français la placent parmi leurs trois premiers critères, derrière le prix (57 %) et la qualité (61 %) ([CNIL](https://cnil.fr/fr/les-francais-sont-ils-prets-payer-pour-des-services-en-ligne-sans-publicite-ciblee) , étude Harris ; extrait de recherche, page non ouverte).
 - **Tests auprès de 5 à 10 personnes :**
   1. entretien sur « le dernier trajet où une idée vous est venue » et photos de l'habitacle ;
   2. maquette imprimée en 3D posée une semaine : la personne note à l'arrêt chaque usage qu'elle en aurait fait ;

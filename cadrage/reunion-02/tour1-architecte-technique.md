@@ -1,7 +1,7 @@
 # Tour 1 : architecte technique (réunion n°2)
 
 ## Ma lecture de l'idée
-Le prototype personnel est un **enregistreur autonome fixé dans la voiture** : un bouton, un bip, un micro, une carte microSD. Le transfert et le traitement se font **après le trajet**, chez le porteur. C'est à la portée d'un ingénieur qui développe seul, pour moins de 100 € de matériel. Comme le porteur n'a pas d'échéance, je privilégie une **architecture propre et évolutive** plutôt que le chemin le plus court. Les durées indiquées ci-dessous sont du **temps de travail estimé**, pas des échéances.
+Le prototype est un **enregistreur autonome fixé dans la voiture** (bouton, bip, micro, microSD) ; transfert et traitement se font **après le trajet**, chez le porteur, pour moins de 100 € de matériel. Sans échéance, je privilégie une **architecture propre et évolutive** plutôt que le chemin le plus court. Les durées indiquées ci-dessous sont du **temps de travail estimé**, pas des échéances.
 
 **Un fait nouveau par rapport à la réunion n°1.** Depuis Android 14, une application en arrière-plan ne peut pas ouvrir le micro sur un simple événement Bluetooth ; les appareils compagnons ne font pas partie des exceptions [1]. Un bouton BLE qui « déclenche le téléphone en poche » est donc fragile. Un objet qui **enregistre lui-même** contourne le problème, sur Android comme sur iPhone.
 
@@ -12,7 +12,7 @@ Le prototype personnel est un **enregistreur autonome fixé dans la voiture** : 
 | Matériel | **1a.** Dictaphone Sony ICD-UX570, environ 106 à 110 € [2], fixé sur la console. **1b.** Bouton BLE (Flic 2, 35 à 40 € [3]) et application Android | Seeed XIAO ESP32-S3 Sense, 17 à 20 $ (micro numérique et lecteur microSD intégrés [4][5]), carte microSD 32 Go « industrielle » (~10 €), gros bouton déporté (~3 €), buzzer (~2 €), supercondensateur, boîtier imprimé en 3D. **Total : 40 à 60 €** (estimation) | Circuit sur mesure autour d'un module radio pré-certifié (ESP32-S3 ou nRF52840, XIAO nRF52840 Sense à environ 17 $ [6]), deux micros MEMS, boîtier fini. **150 à 400 €** avec 2 ou 3 itérations de circuit (estimation) |
 | Compétences | Scripts sur ordinateur (1a) ; Kotlin et services Android (1b) | C/C++ embarqué (Arduino ou ESP-IDF), soudure légère, Python côté serveur | Conception de circuit, soudure CMS, firmware basse consommation, application Android |
 | Temps de travail (estimation) | 5 à 10 h (1a) ; 20 à 40 h (1b) | 40 à 80 h, avec ESP-IDF et des tests | 150 à 300 h |
-| Avantages | 1a : aucune électronique, test immédiat de la prise de son. 1b : le moins cher | Autonome, sans téléphone ni Android Auto. Bonne documentation (enregistreur WAV vers microSD [5]) | Meilleure prise de son, base du produit |
+| Avantages | 1a : aucune électronique, test immédiat de la prise de son. 1b : le moins cher | Autonome ; bien documenté [5] | Meilleure prise de son, base du produit |
 | Limites | 1a : petites touches, pas de bip, transfert par câble à la main. 1b : bute sur la limite d'Android 14 [1], micro du téléphone au fond d'une poche | Micro unique, boîtier artisanal, tenue à la chaleur limitée (voir plus bas) | Étape suivante de l'option 2, pas un autre projet |
 
 Je ne retiens pas le **Raspberry Pi Zero 2 W** (prix épargné par les hausses de 2026 [7]). Il met longtemps à démarrer, sa carte SD se corrompt à la coupure du contact, et il ne fait tourner correctement que les petits modèles Whisper, médiocres en français (estimation).
@@ -24,7 +24,7 @@ Je ne retiens pas le **Raspberry Pi Zero 2 W** (prix épargné par les hausses d
 3. **Traitement local**, sur un ordinateur ou un mini-PC du porteur :
    - **Transcription** : whisper.cpp (version 1.9.6, novembre 2026 [8]) avec le modèle large-v3-turbo ou un modèle affiné pour le français [9] ; faster-whisper en alternative. Voxtral Realtime a des poids ouverts sous licence Apache 2.0 [10], mais il demande un GPU d'au moins 16 Go de mémoire en BF16 [11], et la version de février est déjà dépréciée chez Mistral [10].
    - **LLM** : Ministral 3 8B (Apache 2.0), qui tient dans moins de 12 Go de mémoire une fois quantifié [12] et produit environ 20 à 30 jetons par seconde sur un processeur récent, selon une source tierce [13]. Mistral Small 4 (119 milliards de paramètres) est trop lourd [14]. La qualité en français n'a fait l'objet d'aucun banc d'essai sérieux [15] : **à tester sur ses propres idées.**
-   - **Repli dans le cloud européen** : la transcription Voxtral Mini Transcribe V2 coûte 0,003 $ par minute, mais elle n'existe que par API [10]. Le lieu d'hébergement et la durée de conservation sont à vérifier.
+   - **Repli dans le cloud européen** : la transcription Voxtral Mini Transcribe V2 coûte 0,003 $ par minute, mais elle n'existe que par API [10]. Hébergement et conservation à vérifier.
 4. **Coffre.** Un fichier Markdown par idée, avec un en-tête JSON (date, durée, titre, résumé, relances, lien vers l'audio), dans un dossier Obsidian ou synchronisé. L'audio reste sur le serveur domestique, purgé après validation ou au bout de 7 jours : cela remplace le compromis « audio uniquement sur le téléphone » de la réunion n°1.
 
 **Rien ne quitte le domicile.** Le récapitulatif se lit à la maison, jamais au volant.
@@ -50,7 +50,7 @@ Il suffit donc de **concevoir dès maintenant le transfert comme un module inter
 ## Points forts
 - **Faisable seul, et formateur** : 40 à 80 heures de travail sur des briques documentées [4][5][8], qui couvrent l'embarqué, le réseau et l'IA locale.
 - **Ni téléphone ni Android Auto** : cela répond exactement au problème du porteur.
-- **La chaîne est entièrement locale**, sous licences ouvertes (Apache 2.0, MIT) [10][12].
+- **Chaîne entièrement locale**, sous licences ouvertes [10][12].
 - **Le matériel a désormais une justification technique** (la limite d'Android 14 [1]), en plus de l'ergonomie.
 
 ## Points faibles
