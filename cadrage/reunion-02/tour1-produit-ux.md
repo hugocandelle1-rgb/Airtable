@@ -33,7 +33,7 @@ Un « bouton à idées » autonome dans la voiture, sans téléphone ni Android 
 5. Acceptes-tu de commencer par la version 0 avec un dictaphone ?
 
 ## Mon verdict
-**Vert pour le prototype personnel**, à deux conditions : commencer par la version 0 et écrire les critères de réussite avant de démarrer. **Orange pour le volet commercial** : le problème de la cible reste à prouver. Le prototype passerait à l'orange si aucun emplacement ne permet de déclencher sans regarder, ou si le récapitulatif n'est plus lu au bout de 3 semaines.
+**Vert pour le prototype personnel**, si l'on commence par la version 0 avec des critères de réussite écrits d'avance. **Orange pour le volet commercial** : problème de la cible non prouvé. Le prototype passe à l'orange si aucun emplacement ne permet de déclencher sans regarder, ou si le récapitulatif n'est plus lu après 3 semaines.
 
 ---
 
@@ -41,10 +41,10 @@ Un « bouton à idées » autonome dans la voiture, sans téléphone ni Android 
 1. **Avant le départ.** L'objet est clipsé sur une base aimantée, sur la console, à portée de la main droite, qui va déjà vers le levier en boîte manuelle (opinion). Trois bips graves au démarrage si la batterie est faible ou la mémoire pleine.
 2. **L'idée surgit.** Un appui court : bip montant, voyant rouge visible des passagers. La main revient aussitôt au volant (pas besoin de maintenir le bouton).
 3. **Arrêt.** Un nouvel appui court : double bip descendant (« c'est gardé »). Pas d'arrêt sur un silence, qui couperait une pause de réflexion ; arrêt automatique à 3 minutes, annoncé 15 secondes avant (estimations).
-4. **Compléter.** Faire une nouvelle capture qui commence par « suite… ». Le traitement du soir la fusionne avec l'idée précédente.
-5. **Annuler.** Un appui long de 2 secondes, pendant l'enregistrement ou juste après, déclenche un bip grave. L'idée part dans une corbeille vidée au bout de 7 jours. Dire « annule » marche aussi : c'est traité le soir.
+4. **Compléter.** Une nouvelle capture commençant par « suite… », fusionnée le soir avec la précédente.
+5. **Annuler.** Appui long de 2 secondes, pendant ou juste après : bip grave, idée mise dans une corbeille vidée à 7 jours. Dire « annule » marche aussi.
 6. **Arrivée.** Rien à faire : transfert dès que l'objet capte le Wi-Fi du domicile ou le téléphone (choix de l'architecte), effacement après accusé de réception. Voyant orange lent : idées en attente ; éclair vert : tout est transféré.
-7. **Rangement dans le coffre.** Une fiche Markdown par idée, rangée par date : titre de 5 à 8 mots, résumé de 2 ou 3 phrases, transcription, audio (gardé 7 jours ou jusqu'à validation, comme en réunion n°1), statut (nouvelle, à creuser, en cours, classée), étiquettes. Pas de géolocalisation.
+7. **Coffre.** Une fiche Markdown par idée : titre court, résumé de 2 ou 3 phrases, transcription, audio (7 jours ou jusqu'à validation, comme en réunion n°1), statut (nouvelle, à creuser, en cours, classée), étiquettes.
 8. **Récapitulatif.** Une note par soir à heure fixe (vers 20 h 30), seulement s'il y a eu des idées, jamais en conduite. Un écran : l'idée la plus prometteuse d'abord, puis une ligne par idée avec lien vers sa fiche, « à réécouter » si la transcription est douteuse.
 9. **Relances du LLM.** Deux ou trois questions écrites au plus par idée (« quel premier pas ? », « pour qui ? ») ; un seul rappel à 7 jours pour une idée prometteuse sans réponse ; le dimanche, « 3 idées qui méritent une suite ». Le porteur répond dans la fiche et change le statut.
 
@@ -54,7 +54,7 @@ Un « bouton à idées » autonome dans la voiture, sans téléphone ni Android 
 - **Pas d'écran**, qui attirerait le regard : des sons pour le conducteur, un voyant pour les passagers.
 
 ## Annexe C : périmètre et critères de réussite
-L'absence de délai permet d'avancer par versions, chacune validée par l'usage avant la suivante.
+Sans délai imposé, on avance par versions, chacune validée par l'usage.
 
 | Indispensable (V0 puis V1) | Plus tard (V2 et suivantes) | Exclu |
 |---|---|---|
@@ -69,7 +69,7 @@ L'absence de délai permet d'avancer par versions, chacune validée par l'usage 
 2. au moins 9 déclenchements sur 10 se sont faits sans regarder, et jamais avec le téléphone en main ;
 3. il y a eu au moins 3 captures par semaine, et ce rythme tient encore en semaines 4 à 6 ;
 4. au moins 80 % des fiches se lisent sans réécouter l'audio ;
-5. au moins 50 % des idées ont été rouvertes sous 7 jours, et au moins une idée par mois a avancé grâce à une relance ;
+5. au moins 50 % des idées rouvertes sous 7 jours, et une idée par mois avancée grâce à une relance ;
 6. test de privation : sur une semaine sans l'objet, le porteur constate qu'il perd des idées.
 
 ## Annexe D : la cible commerciale (second plan)
