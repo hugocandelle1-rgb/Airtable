@@ -27,8 +27,8 @@
   2. plus tard, l'envoyer **en BLE vers le téléphone juste après chaque capture**, moteur tournant.
 
   **Le système stop-start est le vrai piège** : chaque redémarrage fait chuter la tension, et peut redémarrer l'objet en pleine capture. Le supercondensateur doit tenir ces creux, à mesurer comme le propose `risques-conformite`.
-- **Les dates des idées.** Sans batterie, il n'y a pas d'horloge qui survit à la coupure. Il faut horodater au transfert et garder un numéro de séquence, ou ajouter une horloge sauvegardée par supercondensateur.
-- **Le chiffrement de la microSD (réponse à `risques-conformite`) : oui, et peu coûteux.** Chaque fichier est chiffré avec la clé publique du serveur de la maison, grâce à la bibliothèque mbedTLS incluse dans ESP-IDF. L'objet ne peut pas relire ses propres fichiers : **un vol de l'objet ou de la carte n'expose rien.** L'audio est effacé de la carte après l'accusé de réception.
+- **Les dates des idées.** Sans batterie, il n'y a pas d'horloge qui survit à la coupure. Il faut horodater au transfert, avec un numéro de séquence.
+- **Le chiffrement de la microSD (réponse à `risques-conformite`) : oui, et peu coûteux.** Chaque fichier est chiffré avec la clé publique du serveur de la maison (mbedTLS, dans ESP-IDF). L'objet ne peut pas relire ses propres fichiers : **un vol de l'objet ou de la carte n'expose rien.** L'audio est effacé de la carte après l'accusé de réception.
 - **La sauvegarde Android** ne concerne pas la version 0, qui se passe du téléphone. La future application BLE la désactivera (`allowBackup=false`) et se passera de la permission INTERNET, ce qui rend la promesse vérifiable.
 
 ## Mon verdict révisé
