@@ -1,17 +1,17 @@
 # Tour 1 (réunion n°2) : produit et expérience utilisateur
 
 ## Ma lecture de l'idée
-Le porteur veut un « bouton à idées » autonome dans sa voiture, qui ne demande ni de toucher le téléphone ni Android Auto. Le soir, il retrouve dans son coffre des idées propres et relancées. Le prototype réussit à trois conditions : le geste se fait sans regarder, aucune idée n'est perdue et le récapitulatif du soir est lu.
+Un « bouton à idées » autonome dans la voiture, sans téléphone ni Android Auto, et le soir, des idées propres et relancées dans le coffre. Trois conditions de réussite : un geste fait sans regarder, aucune idée perdue, un récapitulatif lu.
 
 ## Points forts
-- **Un seul utilisateur, un besoin qu'il vit lui-même, aucun délai** : le porteur peut améliorer son prototype version après version, sans recruter de testeurs.
-- **La capture se fait hors ligne, sans téléphone** : on retire le maillon défaillant (le câble et Android Auto). Il n'y a rien à connecter pendant la conduite.
-- **Capter au volant, retravailler à l'arrêt** : cette séparation va dans le sens de la sécurité routière.
+- **Un utilisateur unique, qui vit le besoin et n'a pas de délai** : il peut améliorer son prototype version après version.
+- **Une capture hors ligne et sans téléphone** : le maillon défaillant (câble, Android Auto) disparaît.
+- **Capter au volant, retravailler à l'arrêt** : cohérent avec la sécurité routière.
 
 ## Points faibles
-- **Le problème du porteur se règle peut-être pour moins de 70 €.** Google attribue souvent les déconnexions filaires au câble ([support Google](https://support.google.com/androidauto/answer/6348190)), et un adaptateur sans fil coûte de 55 à 65 € ([Le Café du Geek](https://lecafedugeek.fr/test-aawireless-two-ladaptateur-android-auto-sans-fil-qui-libere-vos-trajets/)). L'objet doit donc aussi se justifier par la vie privée et l'autonomie.
+- **Le problème du porteur se règle peut-être pour moins de 70 €.** Google attribue souvent les déconnexions filaires au câble ([support Google](https://support.google.com/androidauto/answer/6348190)), et un adaptateur sans fil coûte de 55 à 65 € ([Le Café du Geek](https://lecafedugeek.fr/test-aawireless-two-ladaptateur-android-auto-sans-fil-qui-libere-vos-trajets/)). L'objet doit aussi se justifier par la vie privée.
 - **Le problème du porteur n'est pas celui de la cible**, qui n'a pas Android Auto (annexe D).
-- **Un ingénieur sans échéance risque de peaufiner le matériel avant de vérifier l'usage.** Or la valeur se joue le soir, dans le récapitulatif.
+- **Sans échéance, un ingénieur risque de peaufiner le matériel avant de vérifier l'usage**, alors que la valeur se joue dans le récapitulatif du soir.
 
 ## Risques majeurs
 | Risque | Probabilité | Impact | Piste de réduction |
@@ -23,10 +23,8 @@ Le porteur veut un « bouton à idées » autonome dans sa voiture, qui ne deman
 | Les passagers sont enregistrés à leur insu | Moyenne | Moyen | Voyant rouge et bip à chaque enregistrement |
 
 ## Hypothèses à valider
-- **Un bouton, trouvé sans regarder, suffit.** Version 0 : un dictaphone du commerce à un bouton (30 à 60 €, estimation), fixé à l'emplacement prévu. Le soir, transfert par câble et script de transcription et de résumé. En une à deux semaines, on teste le geste, l'emplacement, le bruit et le récapitulatif, sans rien souder.
-- **La transcription reste exploitable dans l'habitacle** (H5 de la réunion n°1) : 20 à 50 enregistrements réels.
-- **Le récapitulatif fait agir** : critères de l'annexe C.
-- **La cible partage le problème** : 5 à 10 entretiens (annexe D).
+- **Un bouton, trouvé sans regarder, suffit, et la transcription tient dans le bruit (H5 de la réunion n°1).** Version 0 : un dictaphone du commerce à un bouton (30 à 60 €, estimation) fixé à l'emplacement prévu ; le soir, transfert par câble et script de transcription et de résumé. Une à deux semaines, rien à souder.
+- **Le récapitulatif fait agir** (annexe C) et **la cible partage le problème** (annexe D).
 
 ## Questions au porteur de projet
 1. Ta voiture a-t-elle une boîte manuelle ou automatique ? Quelle place libre sur la console, et quelle prise (USB, allume-cigare) ?
@@ -41,19 +39,19 @@ Le porteur veut un « bouton à idées » autonome dans sa voiture, qui ne deman
 ---
 
 ## Annexe A : parcours du prototype personnel
-1. **Avant le départ.** L'objet est clipsé sur une base aimantée, sur la console, à portée de la main droite. En boîte manuelle, cette main va déjà vers le levier (opinion). Rien à faire au démarrage. Trois bips graves signalent une batterie faible ou une mémoire pleine.
-2. **L'idée surgit.** Un appui court lance l'enregistrement : bip montant, voyant rouge fixe visible des passagers. La main revient tout de suite au volant : un appui démarre, un autre arrête, pas besoin de maintenir le bouton.
-3. **Arrêt.** Un nouvel appui court arrête l'enregistrement, avec un double bip descendant (« c'est gardé »). Pas d'arrêt automatique sur un silence, pour ne pas couper une pause de réflexion. Arrêt automatique après 3 minutes, avec un bip d'avertissement 15 secondes avant (durées estimées).
+1. **Avant le départ.** L'objet est clipsé sur une base aimantée, sur la console, à portée de la main droite, qui va déjà vers le levier en boîte manuelle (opinion). Trois bips graves au démarrage si la batterie est faible ou la mémoire pleine.
+2. **L'idée surgit.** Un appui court : bip montant, voyant rouge visible des passagers. La main revient aussitôt au volant (pas besoin de maintenir le bouton).
+3. **Arrêt.** Un nouvel appui court : double bip descendant (« c'est gardé »). Pas d'arrêt sur un silence, qui couperait une pause de réflexion ; arrêt automatique à 3 minutes, annoncé 15 secondes avant (estimations).
 4. **Compléter.** Faire une nouvelle capture qui commence par « suite… ». Le traitement du soir la fusionne avec l'idée précédente.
 5. **Annuler.** Un appui long de 2 secondes, pendant l'enregistrement ou juste après, déclenche un bip grave. L'idée part dans une corbeille vidée au bout de 7 jours. Dire « annule » marche aussi : c'est traité le soir.
-6. **Arrivée.** Rien à faire. L'objet transfère ses fichiers dès qu'il capte le Wi-Fi du domicile ou le téléphone (choix de l'architecte), et ne les efface qu'après l'accusé de réception. Un voyant orange lent signale des idées en attente, un éclair vert que tout est transféré.
+6. **Arrivée.** Rien à faire : transfert dès que l'objet capte le Wi-Fi du domicile ou le téléphone (choix de l'architecte), effacement après accusé de réception. Voyant orange lent : idées en attente ; éclair vert : tout est transféré.
 7. **Rangement dans le coffre.** Une fiche Markdown par idée, rangée par date : titre de 5 à 8 mots, résumé de 2 ou 3 phrases, transcription, audio (gardé 7 jours ou jusqu'à validation, comme en réunion n°1), statut (nouvelle, à creuser, en cours, classée), étiquettes. Pas de géolocalisation.
-8. **Récapitulatif.** Une note par soir, à heure fixe (vers 20 h 30), seulement s'il y a eu des idées, jamais pendant la conduite. Elle tient en un écran : l'idée la plus prometteuse d'abord, puis une ligne par idée avec un lien vers sa fiche. Les transcriptions douteuses sont marquées « à réécouter ».
+8. **Récapitulatif.** Une note par soir à heure fixe (vers 20 h 30), seulement s'il y a eu des idées, jamais en conduite. Un écran : l'idée la plus prometteuse d'abord, puis une ligne par idée avec lien vers sa fiche, « à réécouter » si la transcription est douteuse.
 9. **Relances du LLM.** Deux ou trois questions écrites au plus par idée, concrètes (« quel premier pas ? », « pour qui ? »). Un seul rappel à 7 jours pour une idée prometteuse restée sans réponse. Le dimanche, « 3 idées qui méritent une suite ». Rien sur une idée classée.
 10. **Le soir.** Le porteur répond dans la fiche et change le statut.
 
 ## Annexe B : forme physique
-- **Un galet de 4 à 5 cm** (estimation : il tient dans la paume et se glisse dans une poche), posé sur une base aimantée qui l'oriente toujours dans le même sens. On le retire pour le recharger ou pour s'en servir à pied.
+- **Un galet de 4 à 5 cm** (estimation : tient dans la paume et dans une poche), sur une base aimantée qui l'oriente toujours de la même façon. On le retire pour le recharger ou s'en servir à pied.
 - **Un seul gros bouton concave, avec un picot central**, pour le trouver au toucher. Trois gestes seulement : appui court, appui long, mot « suite ». Un second bouton ajouterait des risques d'erreur au volant.
 - **Pas d'écran** : il attirerait le regard. Le conducteur est guidé par des sons, les passagers sont prévenus par un voyant.
 
@@ -81,15 +79,8 @@ L'absence de délai permet d'avancer par versions, chacune validée par l'usage 
 - **Le problème est-il partagé ?** L'instabilité d'Android Auto, non. L'interdiction du téléphone tenu en main, oui : 135 € d'amende et 3 points ([L'argus](https://www.largus.fr/actualite-automobile/utiliser-son-telephone-dans-une-voiture-a-l-arret-est-ce-autorise-30000069.html), article R412-6-1 du Code de la route). Mais la cible a un contournement gratuit : « Ok Google » avec le téléphone dans un support (opinion, non testé). C'est lui qu'il faut battre, sur la fiabilité dans le bruit et sur la vie privée.
 - **Ce que la cible change au produit :** prix bas, installation sans outil, pas de compte ni d'abonnement obligatoire, traitement possible sur un téléphone d'entrée de gamme (à confirmer par l'architecte). L'argument de la vie privée reste à prouver. Selon une étude Harris pour la CNIL, 51 % des Français placent la protection des données parmi leurs trois premiers critères, derrière le prix (57 %) et la qualité (61 %) ([CNIL](https://cnil.fr/fr/les-francais-sont-ils-prets-payer-pour-des-services-en-ligne-sans-publicite-ciblee) ; chiffres tirés d'un extrait de recherche, la page n'a pas pu être ouverte).
 - **Tests auprès de 5 à 10 personnes :**
-  1. un entretien sur « le dernier trajet où une idée vous est venue » ;
-  2. des photos de l'habitacle (type de boîte, place libre, prises) ;
-  3. une maquette imprimée en 3D posée une semaine : la personne note à l'arrêt chaque fois qu'elle s'en serait servie ;
-  4. un récapitulatif construit avec leurs propres idées : est-il lu ?
-  5. un choix entre traitement local, cloud européen et cloud américain.
+  1. entretien sur « le dernier trajet où une idée vous est venue » et photos de l'habitacle ;
+  2. maquette imprimée en 3D posée une semaine : la personne note à l'arrêt chaque usage qu'elle en aurait fait ;
+  3. récapitulatif construit avec ses propres idées : est-il lu ?
+  4. choix entre traitement local, cloud européen et cloud américain.
 
-## Sources
-- https://support.google.com/androidauto/answer/6348190
-- https://lecafedugeek.fr/test-aawireless-two-ladaptateur-android-auto-sans-fil-qui-libere-vos-trajets/
-- https://www.statistiques.developpement-durable.gouv.fr/40-millions-de-voitures-en-circulation-en-france-au-1er-janvier-2026
-- https://www.largus.fr/actualite-automobile/utiliser-son-telephone-dans-une-voiture-a-l-arret-est-ce-autorise-30000069.html
-- https://cnil.fr/fr/les-francais-sont-ils-prets-payer-pour-des-services-en-ligne-sans-publicite-ciblee (non ouverte depuis cette session)
